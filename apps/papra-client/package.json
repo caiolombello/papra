@@ -67,7 +67,7 @@
     "tsx": "catalog:",
     "typescript": "catalog:",
     "unocss": "catalog:",
-    "vite": "^7.1.9",
+    "vite": "^7.3.7",
     "vite-plugin-solid": "^2.11.9",
     "vitest": "catalog:"
   }
